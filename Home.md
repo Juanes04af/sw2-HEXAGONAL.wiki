@@ -6,4 +6,4 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 ### Dominio
 
-<img width="1903" height="1280" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/f3e10e56-10cc-4338-9b9c-be38f25ba9cb" />
+<img width="1092" height="921" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/841ef039-5559-498e-ac30-bf51c7b544e1" />
