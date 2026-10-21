@@ -6,7 +6,13 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 ### Dominio
 
+#### Diagrama de Clases
+
 <img width="1092" height="921" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/841ef039-5559-498e-ac30-bf51c7b544e1" />
+
+### Diagrama Observer y Chain of Responsibility
+
+<img width="2640" height="2025" alt="observeryCadena" src="https://github.com/user-attachments/assets/0a04d528-f3c3-4d56-9ba5-a2e5ffef4cbc" />
 
 ### Funcionalidad 
 Video de funcionalidad DRON
