@@ -20,5 +20,10 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 https://youtu.be/x8EUfs9nVqc
 
-#### Video funcionalidad Observer y Chain of Responsibility
+#### Funcionalidad Observer y Chain of Responsibility
+##### Pruebas JUnit
+<img width="698" height="290" alt="Captura de pantalla 2026-10-22 212006" src="https://github.com/user-attachments/assets/604a6c1c-e5a1-4cdf-bea6-400c59f49525" />
+##### Pantalla 
+<img width="959" height="503" alt="Captura de pantalla 2026-10-22 212323" src="https://github.com/user-attachments/assets/c5b3fcc5-2b6b-4190-97b4-aa9681faed49" />
+
 
