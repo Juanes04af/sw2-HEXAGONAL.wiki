@@ -25,6 +25,47 @@ https://youtu.be/x8EUfs9nVqc
 <img width="698" height="290" alt="Captura de pantalla 2026-10-22 212006" src="https://github.com/user-attachments/assets/604a6c1c-e5a1-4cdf-bea6-400c59f49525" />
 
 ##### Pantalla 
+
+
 <img width="959" height="503" alt="Captura de pantalla 2026-10-22 212323" src="https://github.com/user-attachments/assets/c5b3fcc5-2b6b-4190-97b4-aa9681faed49" />
+
+
+###### 1. Suscribir y desuscribir drones (Observer)
+
+Se elige un dron registrado y una de las cinco ciudades disponibles: Bogotá, Zagreb, Madrid, Tokio o Buenos Aires.
+
+- **Suscribir:** el dron queda registrado como observador de esa ciudad.
+- **Desuscribir:** el dron sale de la ciudad y deja de recibir el clima.
+
+Cada ciudad tiene su propio notificador (`WeatherNotifier`), que guarda la lista de drones suscritos. Una ciudad puede tener varios drones, pero cada dron solo puede estar en una ciudad; si se suscribe a otra, se traslada automáticamente. Las suscripciones no modifican la base de datos.
+
+###### 2. Consultar el clima (Observer)
+
+Al pulsar **Consultar clima**, para cada ciudad con drones suscritos el sistema:
+
+1. Consulta la **API de geocodificación** para obtener la ubicación de la ciudad.
+2. Con esa ubicación, consulta la **API de clima actual**.
+3. El notificador de la ciudad **avisa automáticamente** a todos sus drones, que reciben los cinco datos: temperatura, humedad, viento, presión y visibilidad.
+
+###### 3. Validar si se puede volar (Chain of Responsibility)
+
+El clima pasa por una cadena de cinco validadores, en este orden. Cada uno revisa una sola regla y, si se cumple, pasa el clima al siguiente:
+
+| Validador | Regla |
+|---|---|
+| `TemperatureHandler` | Temperatura entre 0 °C y 40 °C |
+| `HumidityHandler` | Humedad ≤ 85 % |
+| `WindHandler` | Viento ≤ 40 km/h |
+| `PressureHandler` | Presión entre 950 y 1050 hPa |
+| `VisibilityHandler` | Visibilidad ≥ 5 km |
+
+- Si todos aprueban: **CLIMA APTO PARA OPERACIÓN DE DRONES**.
+- Si uno falla, la cadena se detiene, se registra el motivo y se muestra **CLIMA NO APTO PARA OPERACIÓN DE DRONES** con la regla incumplida.
+
+###### 4. Tabla de resultados
+
+Muestra cada dron suscrito con su ciudad, los cinco datos del clima que recibió, si **puede volar** y, en caso negativo, el **motivo del rechazo**.
+
+
 
 
