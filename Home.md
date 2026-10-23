@@ -15,5 +15,10 @@ Welcome to the sw2-HEXAGONAL wiki!
 <img width="2640" height="2025" alt="observeryCadena" src="https://github.com/user-attachments/assets/0a04d528-f3c3-4d56-9ba5-a2e5ffef4cbc" />
 
 ### Funcionalidad 
-Video de funcionalidad DRON
+
+#### Video de funcionalidad DRON
+
 https://youtu.be/x8EUfs9nVqc
+
+#### Video funcionalidad Observer y Chain of Responsibility
+
