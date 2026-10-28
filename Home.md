@@ -18,6 +18,11 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 <img width="2640" height="2025" alt="observeryCadena" src="https://github.com/user-attachments/assets/0a04d528-f3c3-4d56-9ba5-a2e5ffef4cbc" />
 
+### Diagrama  Strategy y Command
+
+<img width="2625" height="2235" alt="tarea10 drawio (1)" src="https://github.com/user-attachments/assets/c057acdf-3a42-455f-a318-0a10b3f6008a" />
+
+
 ### Funcionalidad 
 
 #### Video de funcionalidad DRON
