@@ -1,8 +1,12 @@
 Welcome to the sw2-HEXAGONAL wiki!
 ## Diagrama
 
-#### Creacion diagrama de arquitectura
+#### Diagrama de arquitectura inicial
 <img width="1795" height="657" alt="Creación_Hexagonal" src="https://github.com/user-attachments/assets/7f98e6d8-64c3-4834-9738-c3f6ac759ec8" />
+
+#### Diagrama de arquitectura actualizado hasta Command y Strategy
+
+<img width="4350" height="2221" alt="diagramaArquitecturaHexa" src="https://github.com/user-attachments/assets/0256d930-0c36-4502-b0b5-22d132237963" />
 
 ### Dominio
 
