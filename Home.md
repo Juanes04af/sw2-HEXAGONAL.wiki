@@ -20,7 +20,7 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 ### Diagrama  Strategy y Command
 
-<img width="2625" height="2235" alt="tarea10 drawio (1)" src="https://github.com/user-attachments/assets/c057acdf-3a42-455f-a318-0a10b3f6008a" />
+<img width="2625" height="2235" alt="Untitled Diagram-Page-3 drawio 2" src="https://github.com/user-attachments/assets/4889537f-e8bd-44bd-8f64-79bc7ffffbd4" />
 
 
 ### Funcionalidad 
