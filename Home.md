@@ -8,6 +8,10 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 <img width="4350" height="2221" alt="diagramaArquitecturaHexa" src="https://github.com/user-attachments/assets/0256d930-0c36-4502-b0b5-22d132237963" />
 
+#### Diagrama de arquitectura actualizado hasta State y Mediator 
+
+<img width="3129" height="3331" alt="Diagrama Arquitectura State y Mediator" src="https://github.com/user-attachments/assets/edb55e6d-abec-4ca6-b72d-53c51e41e63c" />
+
 ### Dominio
 
 #### Diagrama de Clases
