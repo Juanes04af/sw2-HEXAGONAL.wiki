@@ -22,6 +22,10 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 <img width="2625" height="2235" alt="Untitled Diagram-Page-3 drawio 2" src="https://github.com/user-attachments/assets/4889537f-e8bd-44bd-8f64-79bc7ffffbd4" />
 
+### Diagrama Mediator - State
+
+<img width="2877" height="3851" alt="tarea10 (1) drawio" src="https://github.com/user-attachments/assets/b250e2c6-9249-4b39-88ed-f31631645795" />
+
 
 ### Funcionalidad 
 
