@@ -28,8 +28,7 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 ### Diagrama Mediator - State
 
-<img width="2877" height="3851" alt="tarea10 (1) drawio" src="https://github.com/user-attachments/assets/b250e2c6-9249-4b39-88ed-f31631645795" />
-
+<img width="3067" height="4407" alt="tarea10 (2) 1" src="https://github.com/user-attachments/assets/ce0b7cdc-40a4-4fed-944b-e7678a896d6c" />
 
 ### Funcionalidad 
 
