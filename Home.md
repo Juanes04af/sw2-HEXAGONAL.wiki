@@ -34,7 +34,12 @@ Welcome to the sw2-HEXAGONAL wiki!
 
 #### Video de funcionalidad DRON
 
+##### Funcionalidad CRUD
 https://youtu.be/x8EUfs9nVqc
+
+##### Funcionalidad State y Mediator 
+
+https://youtu.be/EUmKnczBmmM
 
 #### Funcionalidad Observer y Chain of Responsibility
 ##### Pruebas JUnit
