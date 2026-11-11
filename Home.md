@@ -87,6 +87,7 @@ El clima pasa por una cadena de cinco validadores, en este orden. Cada uno revis
 
 Muestra cada dron suscrito con su ciudad, los cinco datos del clima que recibió, si **puede volar** y, en caso negativo, el **motivo del rechazo**.
 
+#### SonarQube 
 
 
-
+<img width="956" height="377" alt="Captura de pantalla 2026-11-11 133438" src="https://github.com/user-attachments/assets/f8c5c352-84f7-4c85-9fd9-0d525104601e" />
